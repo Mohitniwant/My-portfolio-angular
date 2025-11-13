@@ -1,0 +1,19 @@
+
+.about-section {
+  padding: 80px 20px;
+  background-color: #161b22;
+  color: white;
+  text-align: center;
+}
+
+.about-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #00bfff;
+}
+
+.about-section p {
+  max-width: 700px;
+  margin: 0 auto 15px;
+  line-height: 1.6;
+}

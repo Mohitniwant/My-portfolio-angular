@@ -1,0 +1,41 @@
+.home-section {
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(120deg, #0d1117, #1a1f2b);
+  color: white;
+}
+
+.intro h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.intro span {
+  color: var(--primary-color);
+}
+
+.role {
+  color: var(--secondary-color);
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+  border: none;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: transform 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(108, 99, 255, 0.3);
+}

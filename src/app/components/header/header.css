@@ -1,0 +1,79 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  background: rgba(13, 17, 23, 0.8);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  transition: background 0.3s;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 600;
+  background: linear-gradient(90deg, #0077ff, #6c63ff);
+  background-clip: text;         /* ✅ Standard property */
+  -webkit-background-clip: text; /* ✅ WebKit prefix for Chrome/Safari */
+  color: transparent;            /* Hide default text color */
+  -webkit-text-fill-color: transparent; /* ✅ For Safari/WebKit */
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -3px;
+  left: 0;
+  background: var(--primary-color);
+  transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    background: rgba(13, 17, 23, 0.95);
+    position: absolute;
+    width: 100%;
+    top: 60px;
+    left: 0;
+    display: none;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+}
